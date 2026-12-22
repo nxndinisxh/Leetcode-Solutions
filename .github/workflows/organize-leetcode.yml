@@ -1,3 +1,258 @@
+name: Update solved topics
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Sync LeetCode"]
+    types: [completed]
+permissions:
+  contents: write
+concurrency:
+  group: solved-topics
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Build topic index
+        shell: python
+        run: |
+          from pathlib import Path
+          import re, subprocess
+          source = Path('solutions')
+          if source.is_symlink():
+              raise SystemExit('Unexpected symlink at solutions')
+          if source.is_dir():
+              for folder in sorted(source.iterdir()):
+                  if not re.fullmatch(r'[0-9]+-[a-z0-9-]+',folder.name) or folder.is_symlink() or not folder.is_dir():
+                      print(f'Leaving unrelated entry {folder} in place')
+                      continue
+                  dest = Path(folder.name)
+                  if not dest.exists() and not dest.is_symlink():
+                      subprocess.run(['git','mv',str(folder),str(dest)],check=True)
+                      continue
+                  if dest.is_symlink() or not dest.is_dir():
+                      raise SystemExit(f'Unexpected destination {dest}')
+                  for file in sorted(folder.rglob('*')):
+                      if file.is_symlink():
+                          raise SystemExit(f'Unexpected symlink {file}')
+                      if not file.is_file():
+                          continue
+                      target = dest / file.relative_to(folder)
+                      if any(d.is_symlink() for d in target.parents) or target.is_symlink():
+                          raise SystemExit(f'Unexpected symlink near {target}')
+                      target.parent.mkdir(parents=True,exist_ok=True)
+                      if target.exists():
+                          if target.is_file() and target.read_bytes()==file.read_bytes():
+                              subprocess.run(['git','rm','--',str(file)],check=True)
+                              continue
+                          target = target.with_name('synced-'+target.name)
+                          if target.exists() or target.is_symlink():
+                              if target.is_symlink() or target.read_bytes()!=file.read_bytes():
+                                  raise SystemExit(f'Conflicting versions at {file} and {target}. Resolve manually.')
+                              subprocess.run(['git','rm','--',str(file)],check=True)
+                              continue
+                      subprocess.run(['git','mv',str(file),str(target)],check=True)
+              if source.exists() and not any(source.iterdir()):
+                  source.rmdir()
+          seed = {
+              'two-sum': ['Array', 'Hash Table'],
+              'longest-substring-without-repeating-characters': ['Hash Table', 'String', 'Sliding Window'],
+              'longest-palindromic-substring': ['Two Pointers', 'String', 'Dynamic Programming'],
+              'container-with-most-water': ['Array', 'Two Pointers'],
+              '3sum': ['Array', 'Two Pointers', 'Sorting'],
+              'remove-nth-node-from-end-of-list': ['Two Pointers', 'Linked List'],
+              'valid-parentheses': ['String', 'Stack'],
+              'merge-two-sorted-lists': ['Linked List', 'Recursion'],
+              'merge-k-sorted-lists': ['Linked List', 'Heap (Priority Queue)', 'Divide and Conquer'],
+              'search-in-rotated-sorted-array': ['Array', 'Binary Search'],
+              'combination-sum': ['Array', 'Backtracking'],
+              'rotate-image': ['Array', 'Matrix', 'Math'],
+              'group-anagrams': ['Array', 'Hash Table', 'String', 'Sorting'],
+              'maximum-subarray': ['Array', 'Dynamic Programming', 'Divide and Conquer'],
+              'spiral-matrix': ['Array', 'Matrix', 'Simulation'],
+              'jump-game': ['Array', 'Dynamic Programming', 'Greedy'],
+              'merge-intervals': ['Array', 'Sorting'],
+              'insert-interval': ['Array'],
+              'unique-paths': ['Dynamic Programming', 'Math', 'Combinatorics'],
+              'climbing-stairs': ['Dynamic Programming', 'Math'],
+              'set-matrix-zeroes': ['Array', 'Hash Table', 'Matrix'],
+              'minimum-window-substring': ['Hash Table', 'String', 'Sliding Window'],
+              'word-search': ['Array', 'String', 'Depth-First Search', 'Backtracking', 'Matrix'],
+              'decode-ways': ['String', 'Dynamic Programming'],
+              'validate-binary-search-tree': ['Binary Tree', 'Binary Search Tree', 'Depth-First Search'],
+              'same-tree': ['Binary Tree', 'Depth-First Search', 'Breadth-First Search'],
+              'binary-tree-level-order-traversal': ['Binary Tree', 'Breadth-First Search'],
+              'maximum-depth-of-binary-tree': ['Binary Tree', 'Depth-First Search', 'Breadth-First Search'],
+              'construct-binary-tree-from-preorder-and-inorder-traversal': ['Array', 'Hash Table', 'Binary Tree', 'Divide and Conquer'],
+              'best-time-to-buy-and-sell-stock': ['Array', 'Dynamic Programming'],
+              'binary-tree-maximum-path-sum': ['Dynamic Programming', 'Binary Tree', 'Depth-First Search'],
+              'valid-palindrome': ['Two Pointers', 'String'],
+              'longest-consecutive-sequence': ['Array', 'Hash Table', 'Union Find'],
+              'clone-graph': ['Hash Table', 'Depth-First Search', 'Breadth-First Search', 'Graph'],
+              'word-break': ['Array', 'Hash Table', 'String', 'Dynamic Programming', 'Trie'],
+              'linked-list-cycle': ['Hash Table', 'Two Pointers', 'Linked List'],
+              'reorder-list': ['Two Pointers', 'Linked List', 'Stack', 'Recursion'],
+              'maximum-product-subarray': ['Array', 'Dynamic Programming'],
+              'find-minimum-in-rotated-sorted-array': ['Array', 'Binary Search'],
+              'two-sum-ii---input-array-is-sorted': ['Array', 'Two Pointers', 'Binary Search'],
+              'reverse-bits': ['Bit Manipulation', 'Divide and Conquer'],
+              'number-of-1-bits': ['Bit Manipulation', 'Divide and Conquer'],
+              'house-robber': ['Array', 'Dynamic Programming'],
+              'number-of-islands': ['Array', 'Depth-First Search', 'Breadth-First Search', 'Matrix', 'Union Find'],
+              'reverse-linked-list': ['Linked List', 'Recursion'],
+              'course-schedule': ['Depth-First Search', 'Breadth-First Search', 'Graph', 'Topological Sort'],
+              'house-robber-ii': ['Array', 'Dynamic Programming'],
+              'contains-duplicate': ['Array', 'Hash Table', 'Sorting'],
+              'invert-binary-tree': ['Binary Tree', 'Depth-First Search', 'Breadth-First Search'],
+              'kth-smallest-element-in-a-bst': ['Binary Tree', 'Binary Search Tree', 'Depth-First Search'],
+              'product-of-array-except-self': ['Array', 'Prefix Sum'],
+              'valid-anagram': ['Hash Table', 'String', 'Sorting'],
+              'missing-number': ['Array', 'Hash Table', 'Binary Search', 'Sorting', 'Math', 'Bit Manipulation'],
+              'serialize-and-deserialize-binary-tree': ['String', 'Binary Tree', 'Depth-First Search', 'Breadth-First Search', 'Design'],
+              'longest-increasing-subsequence': ['Array', 'Dynamic Programming', 'Binary Search'],
+              'coin-change': ['Array', 'Dynamic Programming', 'Breadth-First Search'],
+              'counting-bits': ['Dynamic Programming', 'Bit Manipulation'],
+              'reverse-string': ['Two Pointers', 'String'],
+              'pacific-atlantic-water-flow': ['Array', 'Depth-First Search', 'Breadth-First Search', 'Matrix'],
+              'longest-repeating-character-replacement': ['Hash Table', 'String', 'Sliding Window'],
+              'non-overlapping-intervals': ['Array', 'Dynamic Programming', 'Sorting', 'Greedy'],
+              'subtree-of-another-tree': ['Binary Tree', 'Depth-First Search'],
+              'palindromic-substrings': ['Two Pointers', 'String', 'Dynamic Programming'],
+              'count-binary-substrings': ['Two Pointers', 'String'],
+              'stone-game': ['Array', 'Dynamic Programming', 'Math', 'Game Theory'],
+              'fibonacci-number': ['Dynamic Programming', 'Math', 'Recursion'],
+              'lowest-common-ancestor-of-deepest-leaves': ['Binary Tree', 'Depth-First Search', 'Breadth-First Search'],
+              'longest-common-subsequence': ['String', 'Dynamic Programming'],
+              'angle-between-hands-of-a-clock': ['Math'],
+              'stone-game-iii': ['Array', 'Dynamic Programming', 'Game Theory'],
+              'find-the-highest-altitude': ['Array', 'Prefix Sum'],
+              'merge-strings-alternately': ['Two Pointers', 'String'],
+              'find-triangular-sum-of-an-array': ['Array', 'Math', 'Simulation', 'Combinatorics'],
+              'count-the-digits-that-divide-a-number': ['Math'],
+              'minimum-number-of-pushes-to-type-word-ii': ['Hash Table', 'String', 'Sorting', 'Greedy', 'Counting'],
+              'remove-methods-from-project': ['Array', 'Depth-First Search', 'Breadth-First Search', 'Graph'],
+              'smallest-divisible-digit-product-i': ['Math', 'Enumeration'],
+              'smallest-divisible-digit-product-ii': ['String', 'Backtracking', 'Greedy', 'Math'],
+              'unique-3-digit-even-numbers': ['Array', 'Hash Table', 'Backtracking', 'Enumeration'],
+              'process-string-with-special-operations-i': ['String', 'Stack', 'Simulation'],
+              'smallest-missing-multiple-of-k': ['Array', 'Hash Table'],
+              'find-missing-elements': ['Array', 'Hash Table', 'Sorting'],
+          }
+          import json, re, time
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from urllib.parse import quote
+          from collections import defaultdict
+
+          cache = Path('.github/leetcode-tags.json')
+          tags = json.loads(cache.read_text()) if cache.exists() else {}
+          problems = {}
+          for folder in sorted(Path('.').rglob('*')):
+              match = re.fullmatch(r'\d+-([a-z0-9-]+)', folder.name)
+              if match and folder.is_dir() and any(p.is_file() and p.suffix.lower() not in ('','.md','.txt','.json') for p in folder.iterdir()):
+                  problems.setdefault(match[1], folder)
+          if not problems:
+              raise SystemExit('No numbered solution folders found')
+
+          # Prefer LeetCode's published tags. Fall back to curated labels if unavailable.
+          level_file = Path('.github/leetcode-difficulty.json')
+          levels = json.loads(level_file.read_text()) if level_file.exists() else {}
+          fallback = {'3sum': 'Medium', 'angle-between-hands-of-a-clock': 'Medium', 'best-time-to-buy-and-sell-stock': 'Easy', 'binary-tree-level-order-traversal': 'Medium', 'binary-tree-maximum-path-sum': 'Hard', 'climbing-stairs': 'Easy', 'clone-graph': 'Medium', 'coin-change': 'Medium', 'combination-sum': 'Medium', 'construct-binary-tree-from-preorder-and-inorder-traversal': 'Medium', 'container-with-most-water': 'Medium', 'contains-duplicate': 'Easy', 'count-binary-substrings': 'Easy', 'count-the-digits-that-divide-a-number': 'Easy', 'counting-bits': 'Easy', 'course-schedule': 'Medium', 'decode-ways': 'Medium', 'fibonacci-number': 'Easy', 'find-minimum-in-rotated-sorted-array': 'Medium', 'find-missing-elements': 'Easy', 'find-the-highest-altitude': 'Easy', 'find-triangular-sum-of-an-array': 'Medium', 'group-anagrams': 'Medium', 'house-robber': 'Medium', 'house-robber-ii': 'Medium', 'insert-interval': 'Medium', 'invert-binary-tree': 'Easy', 'jump-game': 'Medium', 'kth-smallest-element-in-a-bst': 'Medium', 'linked-list-cycle': 'Easy', 'longest-common-subsequence': 'Medium', 'longest-consecutive-sequence': 'Medium', 'longest-increasing-subsequence': 'Medium', 'longest-palindromic-substring': 'Medium', 'longest-repeating-character-replacement': 'Medium', 'longest-substring-without-repeating-characters': 'Medium', 'lowest-common-ancestor-of-deepest-leaves': 'Medium', 'maximum-depth-of-binary-tree': 'Easy', 'maximum-product-subarray': 'Medium', 'maximum-subarray': 'Medium', 'merge-intervals': 'Medium', 'merge-k-sorted-lists': 'Hard', 'merge-strings-alternately': 'Easy', 'merge-two-sorted-lists': 'Easy', 'minimum-number-of-pushes-to-type-word-ii': 'Medium', 'minimum-window-substring': 'Hard', 'missing-number': 'Easy', 'non-overlapping-intervals': 'Medium', 'number-of-1-bits': 'Easy', 'number-of-islands': 'Medium', 'pacific-atlantic-water-flow': 'Medium', 'palindromic-substrings': 'Medium', 'process-string-with-special-operations-i': 'Medium', 'product-of-array-except-self': 'Medium', 'remove-methods-from-project': 'Medium', 'remove-nth-node-from-end-of-list': 'Medium', 'reorder-list': 'Medium', 'reverse-bits': 'Easy', 'reverse-linked-list': 'Easy', 'reverse-string': 'Easy', 'rotate-image': 'Medium', 'same-tree': 'Easy', 'search-in-rotated-sorted-array': 'Medium', 'serialize-and-deserialize-binary-tree': 'Hard', 'set-matrix-zeroes': 'Medium', 'smallest-divisible-digit-product-i': 'Easy', 'smallest-divisible-digit-product-ii': 'Hard', 'smallest-missing-multiple-of-k': 'Easy', 'spiral-matrix': 'Medium', 'stone-game': 'Medium', 'stone-game-iii': 'Hard', 'subtree-of-another-tree': 'Easy', 'two-sum': 'Easy', 'two-sum-ii---input-array-is-sorted': 'Medium', 'unique-3-digit-even-numbers': 'Easy', 'unique-paths': 'Medium', 'valid-anagram': 'Easy', 'valid-palindrome': 'Easy', 'valid-parentheses': 'Easy', 'validate-binary-search-tree': 'Medium', 'word-break': 'Medium', 'word-search': 'Medium'}
+          # Prefer LeetCode's published tags. Fall back to curated labels if unavailable.
+          missing = [s for s in problems if not tags.get(s) or s not in levels]
+          for offset in range(0, len(missing), 10):
+              batch = missing[offset:offset+10]
+              query = '{' + ' '.join('q%d:question(titleSlug:%s){difficulty topicTags{name}}' %
+                                      (i,json.dumps(re.sub("-+", "-", s))) for i,s in enumerate(batch)) + '}'
+              req = Request('https://leetcode.com/graphql/',data=json.dumps({'query':query}).encode(),
+                            headers={'Content-Type':'application/json','Referer':'https://leetcode.com/problemset/',
+                                     'User-Agent':'Mozilla/5.0'})
+              try:
+                  with urlopen(req, timeout=12) as response:
+                      data = json.load(response)['data']
+                  for i,slug in enumerate(batch):
+                      names = [t['name'] for t in (data.get('q'+str(i)) or {}).get('topicTags',[])]
+                      level = (data.get('q'+str(i)) or {}).get('difficulty')
+                      if level in ('Easy','Medium','Hard'):
+                          levels[slug] = level
+                      if names:
+                          tags[slug] = names
+              except Exception as error:
+                  print(f'::warning::LeetCode unavailable ({error}). Using saved or provisional tags.')
+                  break
+              time.sleep(1)
+          if tags:
+              cache.write_text(json.dumps(tags, indent=2, sort_keys=True)+'\n')
+          if levels:
+              level_file.write_text(json.dumps(levels, indent=2, sort_keys=True)+'\n')
+          groups = defaultdict(list)
+          counts = defaultdict(int)
+          def link(s,label=None):
+              f = problems[s]
+              return f'[{label or f.name}](./{quote(str(f))}/)'
+          for s in sorted(problems,key=lambda s:int(problems[s].name.split('-')[0])):
+              difficulty = levels.get(s, fallback.get(s,'Pending'))
+              counts[difficulty] += 1
+              for topic in set(tags.get(s) or seed.get(s) or ['Pending tags']):
+                  topic = {'Graph Theory':'Graph','Heap':'Heap (Priority Queue)'}.get(topic,topic)
+                  groups[topic].append(f'| {link(s)} | {difficulty} |')
+          start, end = '<!-- solved-topics:start -->','<!-- solved-topics:end -->'
+          readme = Path('README.md')
+          old = readme.read_text()
+          if old.count(start)!=1 or old.count(end)!=1 or old.index(start)>old.index(end):
+              raise SystemExit('Expected one solved-topics section in README.md')
+          profile_url = 'https://leetcode.com/u/nxndinisah/'
+          query = '{matchedUser(username:"nxndinisah"){submitStatsGlobal{acSubmissionNum{difficulty count}}}}'
+          try:
+              request = Request('https://leetcode.com/graphql/', data=json.dumps({'query':query}).encode(),
+                                headers={'Content-Type':'application/json','Referer':profile_url,'User-Agent':'Mozilla/5.0'})
+              with urlopen(request, timeout=15) as response:
+                  stats = json.load(response)['data']['matchedUser']['submitStatsGlobal']['acSubmissionNum']
+              result = {row['difficulty']:row['count'] for row in stats}
+              assert all(type(result[k]) is int and result[k]>=0 for k in ('All','Easy','Medium','Hard'))
+              assert result['All']==sum(result[k] for k in ('Easy','Medium','Hard'))
+              profile_count = str(result['All'])
+          except Exception as error:
+              print(f'::warning::Profile lookup failed ({error})')
+              last = re.search(r'nxndinisah/\) \| (\d+)',old)
+              profile_count = (last[1]+' (last known)') if last else 'Pending'
+          before, after = old.split(start)[0], old.split(end)[1]
+          if before.strip()=='# Leetcode-Solutions':
+              before = """# Java DSA Practice
+
+          I use this repository to prepare for software engineering interviews. Most solutions are in Java, with occasional C++ submissions.
+
+          ## Why I keep this repository
+
+          When I revisit a problem, I want to remember what made an approach work. For example, both *Two Sum* and *Two Sum II* ask for a pair of numbers. The sorted input in the second problem makes it possible to move two pointers toward each other.
+
+          ## Tech Stack
+
+          - **Primary language** — Java
+          - **Platform** — LeetCode
+          - **Progress tracking** — GitHub Actions
+
+          ## Repository Structure
+
+          Each problem has its own folder at the repository root. For example, [0001-two-sum](./0001-two-sum/) contains the [problem statement](./0001-two-sum/README.md) and my [Java solution](./0001-two-sum/solution.java).
+
+          """
+          lines = [start,'## Topics Covered','']
+          def anchor(t):
+              return re.sub(r'[^\w -]','',t.lower()).replace(' ','-')
+          topics = sorted(groups,key=str.lower)
+          lines += [' · '.join(f'[{t}](#{anchor(t)})' for t in topics),'',
+                    '## Featured Problem Patterns','', '| Pattern | Example problems |','| --- | --- |']
+          for pattern,examples in [
+              ('Hashing',['Two Sum','Group Anagrams']),
+              ('Two Pointers',['Container With Most Water','Valid Palindrome','3Sum']),
               ('Sliding Window',['Longest Substring Without Repeating Characters','Minimum Window Substring']),
               ('Binary Search',['Search in Rotated Sorted Array','Find Minimum in Rotated Sorted Array']),
               ('Linked Lists',['Reverse Linked List','Reorder List']),
