@@ -385,6 +385,11 @@
     "Array",
     "Hash Table"
   ],
+  "two-sum-ii---input-array-is-sorted": [
+    "Array",
+    "Two Pointers",
+    "Binary Search"
+  ],
   "unique-3-digit-even-numbers": [
     "Array",
     "Hash Table",
