@@ -1,0 +1,435 @@
+{
+  "3sum": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+  ],
+  "angle-between-hands-of-a-clock": [
+    "Math"
+  ],
+  "best-time-to-buy-and-sell-stock": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "binary-tree-level-order-traversal": [
+    "Tree",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "binary-tree-maximum-path-sum": [
+    "Dynamic Programming",
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "DP on Trees"
+  ],
+  "climbing-stairs": [
+    "Math",
+    "Dynamic Programming",
+    "Memoization"
+  ],
+  "clone-graph": [
+    "Hash Table",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory"
+  ],
+  "coin-change": [
+    "Array",
+    "Dynamic Programming",
+    "Breadth-First Search",
+    "Knapsack Problem",
+    "Complete Knapsack"
+  ],
+  "combination-sum": [
+    "Array",
+    "Backtracking"
+  ],
+  "construct-binary-tree-from-preorder-and-inorder-traversal": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Tree",
+    "Binary Tree"
+  ],
+  "container-with-most-water": [
+    "Array",
+    "Two Pointers",
+    "Greedy"
+  ],
+  "contains-duplicate": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+  ],
+  "count-binary-substrings": [
+    "Two Pointers",
+    "String"
+  ],
+  "count-the-digits-that-divide-a-number": [
+    "Math"
+  ],
+  "counting-bits": [
+    "Dynamic Programming",
+    "Bit Manipulation"
+  ],
+  "course-schedule": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
+  ],
+  "decode-ways": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "fibonacci-number": [
+    "Math",
+    "Dynamic Programming",
+    "Recursion",
+    "Memoization"
+  ],
+  "find-minimum-in-rotated-sorted-array": [
+    "Array",
+    "Binary Search"
+  ],
+  "find-missing-elements": [
+    "Array",
+    "Hash Table",
+    "Sorting"
+  ],
+  "find-the-highest-altitude": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "find-triangular-sum-of-an-array": [
+    "Array",
+    "Math",
+    "Simulation",
+    "Combinatorics",
+    "Number Theory"
+  ],
+  "group-anagrams": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Sorting"
+  ],
+  "house-robber": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "house-robber-ii": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "insert-interval": [
+    "Array"
+  ],
+  "invert-binary-tree": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "jump-game": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "kth-smallest-element-in-a-bst": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "linked-list-cycle": [
+    "Hash Table",
+    "Linked List",
+    "Two Pointers",
+    "Floyd's Cycle Finding Algorithm"
+  ],
+  "longest-common-subsequence": [
+    "String",
+    "Dynamic Programming",
+    "Longest Common Subsequence"
+  ],
+  "longest-consecutive-sequence": [
+    "Array",
+    "Hash Table",
+    "Union-Find"
+  ],
+  "longest-increasing-subsequence": [
+    "Array",
+    "Binary Search",
+    "Dynamic Programming",
+    "Longest Increasing Subsequence"
+  ],
+  "longest-palindromic-substring": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming",
+    "Manacher"
+  ],
+  "longest-repeating-character-replacement": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+  ],
+  "longest-substring-without-repeating-characters": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+  ],
+  "lowest-common-ancestor-of-deepest-leaves": [
+    "Hash Table",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree",
+    "Binary Lifting",
+    "Lowest Common Ancestor",
+    "DP on Trees"
+  ],
+  "maximum-depth-of-binary-tree": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "maximum-product-subarray": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "maximum-subarray": [
+    "Array",
+    "Divide and Conquer",
+    "Dynamic Programming"
+  ],
+  "merge-intervals": [
+    "Array",
+    "Sorting",
+    "Quicksort"
+  ],
+  "merge-k-sorted-lists": [
+    "Linked List",
+    "Divide and Conquer",
+    "Heap (Priority Queue)",
+    "Merge Sort",
+    "Tournament Sort"
+  ],
+  "merge-strings-alternately": [
+    "Two Pointers",
+    "String"
+  ],
+  "merge-two-sorted-lists": [
+    "Linked List",
+    "Recursion"
+  ],
+  "minimum-number-of-pushes-to-type-word-ii": [
+    "Hash Table",
+    "String",
+    "Greedy",
+    "Sorting",
+    "Counting"
+  ],
+  "minimum-window-substring": [
+    "Hash Table",
+    "String",
+    "Sliding Window"
+  ],
+  "missing-number": [
+    "Array",
+    "Hash Table",
+    "Math",
+    "Binary Search",
+    "Bit Manipulation",
+    "Sorting"
+  ],
+  "non-overlapping-intervals": [
+    "Array",
+    "Dynamic Programming",
+    "Greedy",
+    "Sorting"
+  ],
+  "number-of-1-bits": [
+    "Divide and Conquer",
+    "Bit Manipulation"
+  ],
+  "number-of-islands": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+  ],
+  "pacific-atlantic-water-flow": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "palindromic-substrings": [
+    "Two Pointers",
+    "String",
+    "Dynamic Programming"
+  ],
+  "process-string-with-special-operations-i": [
+    "String",
+    "Simulation"
+  ],
+  "product-of-array-except-self": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "remove-methods-from-project": [
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Graph Theory"
+  ],
+  "remove-nth-node-from-end-of-list": [
+    "Linked List",
+    "Two Pointers"
+  ],
+  "reorder-list": [
+    "Linked List",
+    "Two Pointers",
+    "Stack",
+    "Recursion"
+  ],
+  "reverse-bits": [
+    "Divide and Conquer",
+    "Bit Manipulation"
+  ],
+  "reverse-linked-list": [
+    "Linked List",
+    "Recursion"
+  ],
+  "reverse-string": [
+    "Two Pointers",
+    "String"
+  ],
+  "rotate-image": [
+    "Array",
+    "Math",
+    "Matrix"
+  ],
+  "same-tree": [
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Tree"
+  ],
+  "search-in-rotated-sorted-array": [
+    "Array",
+    "Binary Search"
+  ],
+  "serialize-and-deserialize-binary-tree": [
+    "String",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Design",
+    "Binary Tree"
+  ],
+  "set-matrix-zeroes": [
+    "Array",
+    "Hash Table",
+    "Matrix"
+  ],
+  "smallest-divisible-digit-product-i": [
+    "Math",
+    "Enumeration"
+  ],
+  "smallest-divisible-digit-product-ii": [
+    "Math",
+    "String",
+    "Backtracking",
+    "Greedy",
+    "Number Theory"
+  ],
+  "smallest-missing-multiple-of-k": [
+    "Array",
+    "Hash Table"
+  ],
+  "spiral-matrix": [
+    "Array",
+    "Matrix",
+    "Simulation"
+  ],
+  "stone-game": [
+    "Array",
+    "Math",
+    "Dynamic Programming",
+    "Minimax",
+    "Game Theory",
+    "Zero-Sum Game"
+  ],
+  "stone-game-iii": [
+    "Array",
+    "Math",
+    "Dynamic Programming",
+    "Minimax",
+    "Game Theory",
+    "Zero-Sum Game"
+  ],
+  "subtree-of-another-tree": [
+    "Tree",
+    "Depth-First Search",
+    "String Matching",
+    "Binary Tree",
+    "Hash Function"
+  ],
+  "two-sum": [
+    "Array",
+    "Hash Table"
+  ],
+  "unique-3-digit-even-numbers": [
+    "Array",
+    "Hash Table",
+    "Recursion",
+    "Enumeration"
+  ],
+  "unique-paths": [
+    "Math",
+    "Dynamic Programming",
+    "Combinatorics"
+  ],
+  "valid-anagram": [
+    "Hash Table",
+    "String",
+    "Sorting"
+  ],
+  "valid-palindrome": [
+    "Two Pointers",
+    "String"
+  ],
+  "valid-parentheses": [
+    "String",
+    "Stack",
+    "Bracket Sequences"
+  ],
+  "validate-binary-search-tree": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "word-break": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Dynamic Programming",
+    "Trie",
+    "Memoization",
+    "Brute-Force Search"
+  ],
+  "word-search": [
+    "Array",
+    "String",
+    "Backtracking",
+    "Depth-First Search",
+    "Matrix"
+  ]
+}
