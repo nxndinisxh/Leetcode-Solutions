@@ -1,31 +1,20 @@
 class Trie {
-    public static class Node {
-        Node[] children;
-        boolean eow;
-
-        public Node() {
-            children = new Node[26];
-            for(int i=0; i<26; i++) {
-                children[i] = null;
-            }
-            eow = false;
-        }
-    }
-
-    Node root;
+    Trie[] children;
+    boolean eow;
 
     public Trie() {
-        root = new Node();
+        children = new Trie[26];
+        eow = false;
     }
     
     public void insert(String word) {
         int n = word.length();
-        Node curr = root;
+        Trie curr = this;
 
         for(int i=0; i<n; i++) {
             int idx = word.charAt(i) - 'a';
             if(curr.children[idx] == null ) {
-                curr.children[idx] = new Node();
+                curr.children[idx] = new Trie();
             }
             if(i == n-1) {
                 curr.children[idx].eow = true;
@@ -36,7 +25,7 @@ class Trie {
     
     public boolean search(String word) {        
         int n = word.length();
-        Node curr = root;
+        Trie curr = this;
 
         for(int i=0; i<n; i++) {
             int idx = word.charAt(i)-'a';
@@ -55,7 +44,7 @@ class Trie {
     
     public boolean startsWith(String prefix) {
         int n = prefix.length();
-        Node curr = root;
+        Trie curr = this;
 
         for(int i=0; i<n; i++) {
             int idx = prefix.charAt(i)-'a';
