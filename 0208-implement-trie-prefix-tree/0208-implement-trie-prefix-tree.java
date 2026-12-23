@@ -23,13 +23,14 @@ class Trie {
         Node curr = root;
 
         for(int i=0; i<n; i++) {
-            if(curr.children[word.charAt(i) - 'a'] == null ) {
-                curr.children[word.charAt(i) - 'a'] = new Node();
+            int idx = word.charAt(i) - 'a';
+            if(curr.children[idx] == null ) {
+                curr.children[idx] = new Node();
             }
             if(i == n-1) {
-                curr.children[word.charAt(i)-'a'].eow = true;
+                curr.children[idx].eow = true;
             }
-            curr = curr.children[word.charAt(i) - 'a'];
+            curr = curr.children[idx];
         }
     }
     
