@@ -45,11 +45,11 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 82 |
-| **Unique problems in this repository** | **82** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 83 |
+| **Unique problems in this repository** | **83** |
 | Topics | 55 |
 | Easy | 28 |
-| Medium | 48 |
+| Medium | 49 |
 | Hard | 6 |
 
 Each problem counts once in the total and can appear under several topics. Topic tags describe the problem and may include approaches I did not use.
@@ -227,6 +227,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 
 | Problem Name | Difficulty |
 | --- | --- |
+| [0208-implement-trie-prefix-tree](./0208-implement-trie-prefix-tree/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](./0297-serialize-and-deserialize-binary-tree/) | Hard |
 
 ## Directed Acyclic Graph
@@ -336,6 +337,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0133-clone-graph](./0133-clone-graph/) | Medium |
 | [0139-word-break](./0139-word-break/) | Medium |
 | [0141-linked-list-cycle](./0141-linked-list-cycle/) | Easy |
+| [0208-implement-trie-prefix-tree](./0208-implement-trie-prefix-tree/) | Medium |
 | [0217-contains-duplicate](./0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](./0242-valid-anagram/) | Easy |
 | [0268-missing-number](./0268-missing-number/) | Easy |
@@ -522,6 +524,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0091-decode-ways](./0091-decode-ways/) | Medium |
 | [0125-valid-palindrome](./0125-valid-palindrome/) | Easy |
 | [0139-word-break](./0139-word-break/) | Medium |
+| [0208-implement-trie-prefix-tree](./0208-implement-trie-prefix-tree/) | Medium |
 | [0242-valid-anagram](./0242-valid-anagram/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](./0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0344-reverse-string](./0344-reverse-string/) | Easy |
@@ -573,6 +576,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | Problem Name | Difficulty |
 | --- | --- |
 | [0139-word-break](./0139-word-break/) | Medium |
+| [0208-implement-trie-prefix-tree](./0208-implement-trie-prefix-tree/) | Medium |
 
 ## Two Pointers
 

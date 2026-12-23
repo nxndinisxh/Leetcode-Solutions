@@ -124,6 +124,12 @@
     "Array",
     "Dynamic Programming"
   ],
+  "implement-trie-prefix-tree": [
+    "Hash Table",
+    "String",
+    "Design",
+    "Trie"
+  ],
   "insert-interval": [
     "Array"
   ],
