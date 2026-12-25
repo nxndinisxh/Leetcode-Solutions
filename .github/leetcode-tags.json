@@ -448,5 +448,12 @@
     "Backtracking",
     "Depth-First Search",
     "Matrix"
+  ],
+  "word-search-ii": [
+    "Array",
+    "String",
+    "Backtracking",
+    "Trie",
+    "Matrix"
   ]
 }

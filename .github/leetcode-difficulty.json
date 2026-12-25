@@ -82,5 +82,6 @@
   "valid-parentheses": "Easy",
   "validate-binary-search-tree": "Medium",
   "word-break": "Medium",
-  "word-search": "Medium"
+  "word-search": "Medium",
+  "word-search-ii": "Hard"
 }

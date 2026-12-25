@@ -45,12 +45,12 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 84 |
-| **Unique problems in this repository** | **84** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 85 |
+| **Unique problems in this repository** | **85** |
 | Topics | 55 |
 | Easy | 28 |
 | Medium | 50 |
-| Hard | 6 |
+| Hard | 7 |
 
 Each problem counts once in the total and can appear under several topics. Topic tags describe the problem and may include approaches I did not use.
 
@@ -83,6 +83,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0167-two-sum-ii---input-array-is-sorted](./0167-two-sum-ii---input-array-is-sorted/) | Medium |
 | [0198-house-robber](./0198-house-robber/) | Medium |
 | [0200-number-of-islands](./0200-number-of-islands/) | Medium |
+| [0212-word-search-ii](./0212-word-search-ii/) | Hard |
 | [0213-house-robber-ii](./0213-house-robber-ii/) | Medium |
 | [0217-contains-duplicate](./0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](./0238-product-of-array-except-self/) | Medium |
@@ -105,6 +106,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | --- | --- |
 | [0039-combination-sum](./0039-combination-sum/) | Medium |
 | [0079-word-search](./0079-word-search/) | Medium |
+| [0212-word-search-ii](./0212-word-search-ii/) | Hard |
 | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii/) | Hard |
 
 ## Binary Lifting
@@ -423,6 +425,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0073-set-matrix-zeroes](./0073-set-matrix-zeroes/) | Medium |
 | [0079-word-search](./0079-word-search/) | Medium |
 | [0200-number-of-islands](./0200-number-of-islands/) | Medium |
+| [0212-word-search-ii](./0212-word-search-ii/) | Hard |
 | [0417-pacific-atlantic-water-flow](./0417-pacific-atlantic-water-flow/) | Medium |
 
 ## Memoization
@@ -528,6 +531,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0139-word-break](./0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](./0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](./0211-design-add-and-search-words-data-structure/) | Medium |
+| [0212-word-search-ii](./0212-word-search-ii/) | Hard |
 | [0242-valid-anagram](./0242-valid-anagram/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](./0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0344-reverse-string](./0344-reverse-string/) | Easy |
@@ -581,6 +585,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0139-word-break](./0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](./0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](./0211-design-add-and-search-words-data-structure/) | Medium |
+| [0212-word-search-ii](./0212-word-search-ii/) | Hard |
 
 ## Two Pointers
 
