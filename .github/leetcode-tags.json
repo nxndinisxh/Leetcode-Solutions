@@ -393,6 +393,12 @@
     "Binary Tree",
     "Hash Function"
   ],
+  "toggle-light-bulbs": [
+    "Array",
+    "Hash Table",
+    "Sorting",
+    "Simulation"
+  ],
   "two-sum": [
     "Array",
     "Hash Table"

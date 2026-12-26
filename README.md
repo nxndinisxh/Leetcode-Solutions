@@ -45,10 +45,10 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 85 |
-| **Unique problems in this repository** | **85** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 86 |
+| **Unique problems in this repository** | **86** |
 | Topics | 55 |
-| Easy | 28 |
+| Easy | 29 |
 | Medium | 50 |
 | Hard | 7 |
 
@@ -97,6 +97,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [1833-find-the-highest-altitude](./1833-find-the-highest-altitude/) | Easy |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array/) | Medium |
 | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers/) | Easy |
+| [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
 | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k/) | Easy |
 | [4107-find-missing-elements](./4107-find-missing-elements/) | Easy |
 
@@ -349,6 +350,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [1218-lowest-common-ancestor-of-deepest-leaves](./1218-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers/) | Easy |
+| [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
 | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k/) | Easy |
 | [4107-find-missing-elements](./4107-find-missing-elements/) | Easy |
 
@@ -485,6 +487,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | --- | --- |
 | [0054-spiral-matrix](./0054-spiral-matrix/) | Medium |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array/) | Medium |
+| [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
 | [3931-process-string-with-special-operations-i](./3931-process-string-with-special-operations-i/) | Medium |
 
 ## Sliding Window
@@ -507,6 +510,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0268-missing-number](./0268-missing-number/) | Easy |
 | [0435-non-overlapping-intervals](./0435-non-overlapping-intervals/) | Medium |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
 | [4107-find-missing-elements](./4107-find-missing-elements/) | Easy |
 
 ## Stack
