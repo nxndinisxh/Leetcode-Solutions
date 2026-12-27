@@ -399,6 +399,11 @@
     "Sorting",
     "Simulation"
   ],
+  "traffic-signal-color": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
   "two-sum": [
     "Array",
     "Hash Table"

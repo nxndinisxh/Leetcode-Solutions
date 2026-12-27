@@ -45,10 +45,10 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 86 |
-| **Unique problems in this repository** | **86** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 87 |
+| **Unique problems in this repository** | **87** |
 | Topics | 55 |
-| Easy | 29 |
+| Easy | 30 |
 | Medium | 50 |
 | Hard | 7 |
 
@@ -417,6 +417,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [2608-count-the-digits-that-divide-a-number](./2608-count-the-digits-that-divide-a-number/) | Easy |
 | [3626-smallest-divisible-digit-product-i](./3626-smallest-divisible-digit-product-i/) | Easy |
 | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii/) | Hard |
+| [3894-traffic-signal-color](./3894-traffic-signal-color/) | Easy |
 
 ## Matrix
 
@@ -488,6 +489,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0054-spiral-matrix](./0054-spiral-matrix/) | Medium |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array/) | Medium |
 | [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](./3894-traffic-signal-color/) | Easy |
 | [3931-process-string-with-special-operations-i](./3931-process-string-with-special-operations-i/) | Medium |
 
 ## Sliding Window
@@ -546,6 +548,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [1894-merge-strings-alternately](./1894-merge-strings-alternately/) | Easy |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii/) | Hard |
+| [3894-traffic-signal-color](./3894-traffic-signal-color/) | Easy |
 | [3931-process-string-with-special-operations-i](./3931-process-string-with-special-operations-i/) | Medium |
 
 ## String Matching
