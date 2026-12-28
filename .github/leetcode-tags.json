@@ -399,6 +399,16 @@
     "Sorting",
     "Simulation"
   ],
+  "top-k-frequent-elements": [
+    "Array",
+    "Hash Table",
+    "Divide and Conquer",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Bucket Sort",
+    "Counting",
+    "Quickselect"
+  ],
   "traffic-signal-color": [
     "Math",
     "String",

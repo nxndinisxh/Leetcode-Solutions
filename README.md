@@ -19,7 +19,7 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 <!-- solved-topics:start -->
 ## Topics Covered
 
-[Array](#array) · [Backtracking](#backtracking) · [Binary Lifting](#binary-lifting) · [Binary Search](#binary-search) · [Binary Search Tree](#binary-search-tree) · [Binary Tree](#binary-tree) · [Bit Manipulation](#bit-manipulation) · [Bracket Sequences](#bracket-sequences) · [Breadth-First Search](#breadth-first-search) · [Brute-Force Search](#brute-force-search) · [Combinatorics](#combinatorics) · [Complete Knapsack](#complete-knapsack) · [Counting](#counting) · [Depth-First Search](#depth-first-search) · [Design](#design) · [Directed Acyclic Graph](#directed-acyclic-graph) · [Divide and Conquer](#divide-and-conquer) · [DP on Trees](#dp-on-trees) · [Dynamic Programming](#dynamic-programming) · [Enumeration](#enumeration) · [Floyd's Cycle Finding Algorithm](#floyds-cycle-finding-algorithm) · [Game Theory](#game-theory) · [Graph](#graph) · [Greedy](#greedy) · [Hash Function](#hash-function) · [Hash Table](#hash-table) · [Heap (Priority Queue)](#heap-priority-queue) · [Knapsack Problem](#knapsack-problem) · [Linked List](#linked-list) · [Longest Common Subsequence](#longest-common-subsequence) · [Longest Increasing Subsequence](#longest-increasing-subsequence) · [Lowest Common Ancestor](#lowest-common-ancestor) · [Manacher](#manacher) · [Math](#math) · [Matrix](#matrix) · [Memoization](#memoization) · [Merge Sort](#merge-sort) · [Minimax](#minimax) · [Number Theory](#number-theory) · [Prefix Sum](#prefix-sum) · [Quicksort](#quicksort) · [Recursion](#recursion) · [Simulation](#simulation) · [Sliding Window](#sliding-window) · [Sorting](#sorting) · [Stack](#stack) · [String](#string) · [String Matching](#string-matching) · [Topological Sort](#topological-sort) · [Tournament Sort](#tournament-sort) · [Tree](#tree) · [Trie](#trie) · [Two Pointers](#two-pointers) · [Union-Find](#union-find) · [Zero-Sum Game](#zero-sum-game)
+[Array](#array) · [Backtracking](#backtracking) · [Binary Lifting](#binary-lifting) · [Binary Search](#binary-search) · [Binary Search Tree](#binary-search-tree) · [Binary Tree](#binary-tree) · [Bit Manipulation](#bit-manipulation) · [Bracket Sequences](#bracket-sequences) · [Breadth-First Search](#breadth-first-search) · [Brute-Force Search](#brute-force-search) · [Bucket Sort](#bucket-sort) · [Combinatorics](#combinatorics) · [Complete Knapsack](#complete-knapsack) · [Counting](#counting) · [Depth-First Search](#depth-first-search) · [Design](#design) · [Directed Acyclic Graph](#directed-acyclic-graph) · [Divide and Conquer](#divide-and-conquer) · [DP on Trees](#dp-on-trees) · [Dynamic Programming](#dynamic-programming) · [Enumeration](#enumeration) · [Floyd's Cycle Finding Algorithm](#floyds-cycle-finding-algorithm) · [Game Theory](#game-theory) · [Graph](#graph) · [Greedy](#greedy) · [Hash Function](#hash-function) · [Hash Table](#hash-table) · [Heap (Priority Queue)](#heap-priority-queue) · [Knapsack Problem](#knapsack-problem) · [Linked List](#linked-list) · [Longest Common Subsequence](#longest-common-subsequence) · [Longest Increasing Subsequence](#longest-increasing-subsequence) · [Lowest Common Ancestor](#lowest-common-ancestor) · [Manacher](#manacher) · [Math](#math) · [Matrix](#matrix) · [Memoization](#memoization) · [Merge Sort](#merge-sort) · [Minimax](#minimax) · [Number Theory](#number-theory) · [Prefix Sum](#prefix-sum) · [Quickselect](#quickselect) · [Quicksort](#quicksort) · [Recursion](#recursion) · [Simulation](#simulation) · [Sliding Window](#sliding-window) · [Sorting](#sorting) · [Stack](#stack) · [String](#string) · [String Matching](#string-matching) · [Topological Sort](#topological-sort) · [Tournament Sort](#tournament-sort) · [Tree](#tree) · [Trie](#trie) · [Two Pointers](#two-pointers) · [Union-Find](#union-find) · [Zero-Sum Game](#zero-sum-game)
 
 ## Featured Problem Patterns
 
@@ -45,11 +45,11 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 87 |
-| **Unique problems in this repository** | **87** |
-| Topics | 55 |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 88 |
+| **Unique problems in this repository** | **88** |
+| Topics | 57 |
 | Easy | 30 |
-| Medium | 50 |
+| Medium | 51 |
 | Hard | 7 |
 
 Each problem counts once in the total and can appear under several topics. Topic tags describe the problem and may include approaches I did not use.
@@ -90,6 +90,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0268-missing-number](./0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](./0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](./0322-coin-change/) | Medium |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 | [0417-pacific-atlantic-water-flow](./0417-pacific-atlantic-water-flow/) | Medium |
 | [0435-non-overlapping-intervals](./0435-non-overlapping-intervals/) | Medium |
 | [0909-stone-game](./0909-stone-game/) | Medium |
@@ -187,6 +188,12 @@ Each problem counts once in the total and can appear under several topics. Topic
 | --- | --- |
 | [0139-word-break](./0139-word-break/) | Medium |
 
+## Bucket Sort
+
+| Problem Name | Difficulty |
+| --- | --- |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
+
 ## Combinatorics
 
 | Problem Name | Difficulty |
@@ -204,6 +211,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 
 | Problem Name | Difficulty |
 | --- | --- |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 
 ## Depth-First Search
@@ -250,6 +258,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0190-reverse-bits](./0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](./0191-number-of-1-bits/) | Easy |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 
 ## DP on Trees
 
@@ -346,6 +355,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0217-contains-duplicate](./0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](./0242-valid-anagram/) | Easy |
 | [0268-missing-number](./0268-missing-number/) | Easy |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](./0424-longest-repeating-character-replacement/) | Medium |
 | [1218-lowest-common-ancestor-of-deepest-leaves](./1218-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -359,6 +369,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | Problem Name | Difficulty |
 | --- | --- |
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists/) | Hard |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 
 ## Knapsack Problem
 
@@ -466,6 +477,12 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0238-product-of-array-except-self](./0238-product-of-array-except-self/) | Medium |
 | [1833-find-the-highest-altitude](./1833-find-the-highest-altitude/) | Easy |
 
+## Quickselect
+
+| Problem Name | Difficulty |
+| --- | --- |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
+
 ## Quicksort
 
 | Problem Name | Difficulty |
@@ -510,6 +527,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0217-contains-duplicate](./0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](./0242-valid-anagram/) | Easy |
 | [0268-missing-number](./0268-missing-number/) | Easy |
+| [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 | [0435-non-overlapping-intervals](./0435-non-overlapping-intervals/) | Medium |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
