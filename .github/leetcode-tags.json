@@ -400,6 +400,10 @@
     "Binary Tree",
     "Hash Function"
   ],
+  "sum-of-two-integers": [
+    "Math",
+    "Bit Manipulation"
+  ],
   "toggle-light-bulbs": [
     "Array",
     "Hash Table",

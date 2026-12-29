@@ -45,11 +45,11 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 89 |
-| **Unique problems in this repository** | **89** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 90 |
+| **Unique problems in this repository** | **90** |
 | Topics | 58 |
 | Easy | 30 |
-| Medium | 51 |
+| Medium | 52 |
 | Hard | 8 |
 
 Each problem counts once in the total and can appear under several topics. Topic tags describe the problem and may include approaches I did not use.
@@ -158,6 +158,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0191-number-of-1-bits](./0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](./0268-missing-number/) | Easy |
 | [0338-counting-bits](./0338-counting-bits/) | Easy |
+| [0371-sum-of-two-integers](./0371-sum-of-two-integers/) | Medium |
 
 ## Bracket Sequences
 
@@ -428,6 +429,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0062-unique-paths](./0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](./0070-climbing-stairs/) | Easy |
 | [0268-missing-number](./0268-missing-number/) | Easy |
+| [0371-sum-of-two-integers](./0371-sum-of-two-integers/) | Medium |
 | [0909-stone-game](./0909-stone-game/) | Medium |
 | [1013-fibonacci-number](./1013-fibonacci-number/) | Easy |
 | [1446-angle-between-hands-of-a-clock](./1446-angle-between-hands-of-a-clock/) | Medium |
