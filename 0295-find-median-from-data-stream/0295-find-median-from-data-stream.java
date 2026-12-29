@@ -19,12 +19,12 @@ class MedianFinder {
             rightMinHeap.add(num);
         }
 
-        while(leftMaxHeap.size()-rightMinHeap.size() > 1) {
+        if(leftMaxHeap.size()-rightMinHeap.size() > 1) {
             int ele = leftMaxHeap.poll();
             rightMinHeap.add(ele);
         }
 
-        while(rightMinHeap.size() > leftMaxHeap.size()) {
+        if(rightMinHeap.size() > leftMaxHeap.size()) {
             int ele = rightMinHeap.poll();
             leftMaxHeap.add(ele);
         }
