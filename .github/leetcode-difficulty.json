@@ -18,6 +18,7 @@
   "decode-ways": "Medium",
   "design-add-and-search-words-data-structure": "Medium",
   "fibonacci-number": "Easy",
+  "find-median-from-data-stream": "Hard",
   "find-minimum-in-rotated-sorted-array": "Medium",
   "find-missing-elements": "Easy",
   "find-the-highest-altitude": "Easy",
