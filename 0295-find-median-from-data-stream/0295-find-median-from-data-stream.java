@@ -36,7 +36,7 @@ class MedianFinder {
         if(leftMaxHeap.size() > rightMinHeap.size()) {
             median = leftMaxHeap.peek(); 
         } else {
-            median = (leftMaxHeap.peek() + rightMinHeap.peek())/2.0;
+            median = ((long) leftMaxHeap.peek() + rightMinHeap.peek())/2.0;
         }
 
         return median;
