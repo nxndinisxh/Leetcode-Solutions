@@ -1,50 +1,39 @@
 class MedianFinder {
     PriorityQueue<Integer> leftMaxHeap;
     PriorityQueue<Integer> rightMinHeap;
-    int leftSize;
-    int rightSize;
 
     public MedianFinder() {
         leftMaxHeap = new PriorityQueue<>(Collections.reverseOrder());
         rightMinHeap = new PriorityQueue<>();
-        leftSize = 0;
-        rightSize = 0;
     }
     
     public void addNum(int num) {
-        if(leftSize == 0) {
+        if(leftMaxHeap.size() == 0) {
             leftMaxHeap.add(num);
-            leftSize++;
             return;
         }
 
         if(num <= leftMaxHeap.peek()) {
             leftMaxHeap.add(num);
-            leftSize++;
         } else {
             rightMinHeap.add(num);
-            rightSize++;
         }
 
-        while(leftSize-rightSize > 1) {
+        while(leftMaxHeap.size()-rightMinHeap.size() > 1) {
             int ele = leftMaxHeap.poll();
             rightMinHeap.add(ele);
-            leftSize--;
-            rightSize++;
         }
 
-        while(rightSize > leftSize) {
+        while(rightMinHeap.size() > leftMaxHeap.size()) {
             int ele = rightMinHeap.poll();
             leftMaxHeap.add(ele);
-            leftSize++;
-            rightSize--;
         }
     }
     
     public double findMedian() {
         double median;
 
-        if(leftSize > rightSize) {
+        if(leftMaxHeap.size() > rightMinHeap.size()) {
             median = leftMaxHeap.peek(); 
         } else {
             median = (leftMaxHeap.peek() + rightMinHeap.peek())/2.0;
