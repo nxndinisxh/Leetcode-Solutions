@@ -30,6 +30,7 @@
   "insert-interval": "Medium",
   "invert-binary-tree": "Easy",
   "jump-game": "Medium",
+  "kth-distinct-string-in-an-array": "Easy",
   "kth-smallest-element-in-a-bst": "Medium",
   "linked-list-cycle": "Easy",
   "longest-common-subsequence": "Medium",

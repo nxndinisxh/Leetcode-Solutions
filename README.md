@@ -45,10 +45,10 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 90 |
-| **Unique problems in this repository** | **90** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 91 |
+| **Unique problems in this repository** | **91** |
 | Topics | 58 |
-| Easy | 30 |
+| Easy | 31 |
 | Medium | 52 |
 | Hard | 8 |
 
@@ -96,6 +96,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0909-stone-game](./0909-stone-game/) | Medium |
 | [1522-stone-game-iii](./1522-stone-game-iii/) | Hard |
 | [1833-find-the-highest-altitude](./1833-find-the-highest-altitude/) | Easy |
+| [2053-kth-distinct-string-in-an-array](./2053-kth-distinct-string-in-an-array/) | Easy |
 | [2324-find-triangular-sum-of-an-array](./2324-find-triangular-sum-of-an-array/) | Medium |
 | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers/) | Easy |
 | [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
@@ -213,6 +214,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | Problem Name | Difficulty |
 | --- | --- |
 | [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
+| [2053-kth-distinct-string-in-an-array](./2053-kth-distinct-string-in-an-array/) | Easy |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 
 ## Data Stream
@@ -366,6 +368,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](./0424-longest-repeating-character-replacement/) | Medium |
 | [1218-lowest-common-ancestor-of-deepest-leaves](./1218-lowest-common-ancestor-of-deepest-leaves/) | Medium |
+| [2053-kth-distinct-string-in-an-array](./2053-kth-distinct-string-in-an-array/) | Easy |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers/) | Easy |
 | [3842-toggle-light-bulbs](./3842-toggle-light-bulbs/) | Easy |
@@ -575,6 +578,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0696-count-binary-substrings](./0696-count-binary-substrings/) | Easy |
 | [1250-longest-common-subsequence](./1250-longest-common-subsequence/) | Medium |
 | [1894-merge-strings-alternately](./1894-merge-strings-alternately/) | Easy |
+| [2053-kth-distinct-string-in-an-array](./2053-kth-distinct-string-in-an-array/) | Easy |
 | [3276-minimum-number-of-pushes-to-type-word-ii](./3276-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii/) | Hard |
 | [3894-traffic-signal-color](./3894-traffic-signal-color/) | Easy |

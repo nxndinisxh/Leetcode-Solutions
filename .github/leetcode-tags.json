@@ -157,6 +157,12 @@
     "Dynamic Programming",
     "Greedy"
   ],
+  "kth-distinct-string-in-an-array": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
   "kth-smallest-element-in-a-bst": [
     "Tree",
     "Depth-First Search",
