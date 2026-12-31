@@ -45,10 +45,10 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 91 |
-| **Unique problems in this repository** | **91** |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 92 |
+| **Unique problems in this repository** | **92** |
 | Topics | 58 |
-| Easy | 31 |
+| Easy | 32 |
 | Medium | 52 |
 | Hard | 8 |
 
@@ -329,6 +329,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | --- | --- |
 | [0133-clone-graph](./0133-clone-graph/) | Medium |
 | [0207-course-schedule](./0207-course-schedule/) | Medium |
+| [1791-find-center-of-star-graph](./1791-find-center-of-star-graph/) | Easy |
 | [3561-remove-methods-from-project](./3561-remove-methods-from-project/) | Medium |
 
 ## Greedy
