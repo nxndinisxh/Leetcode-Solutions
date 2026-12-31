@@ -660,3 +660,11 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [1522-stone-game-iii](./1522-stone-game-iii/) | Hard |
 
 <!-- solved-topics:end -->
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/nxndinisxh/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
+<!---LeetCode Topics End-->
