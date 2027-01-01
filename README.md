@@ -19,7 +19,7 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 <!-- solved-topics:start -->
 ## Topics Covered
 
-[Array](#array) · [Backtracking](#backtracking) · [Binary Lifting](#binary-lifting) · [Binary Search](#binary-search) · [Binary Search Tree](#binary-search-tree) · [Binary Tree](#binary-tree) · [Bit Manipulation](#bit-manipulation) · [Bracket Sequences](#bracket-sequences) · [Breadth-First Search](#breadth-first-search) · [Brute-Force Search](#brute-force-search) · [Bucket Sort](#bucket-sort) · [Combinatorics](#combinatorics) · [Complete Knapsack](#complete-knapsack) · [Counting](#counting) · [Data Stream](#data-stream) · [Depth-First Search](#depth-first-search) · [Design](#design) · [Directed Acyclic Graph](#directed-acyclic-graph) · [Divide and Conquer](#divide-and-conquer) · [DP on Trees](#dp-on-trees) · [Dynamic Programming](#dynamic-programming) · [Enumeration](#enumeration) · [Floyd's Cycle Finding Algorithm](#floyds-cycle-finding-algorithm) · [Game Theory](#game-theory) · [Graph](#graph) · [Greedy](#greedy) · [Hash Function](#hash-function) · [Hash Table](#hash-table) · [Heap (Priority Queue)](#heap-priority-queue) · [Knapsack Problem](#knapsack-problem) · [Linked List](#linked-list) · [Longest Common Subsequence](#longest-common-subsequence) · [Longest Increasing Subsequence](#longest-increasing-subsequence) · [Lowest Common Ancestor](#lowest-common-ancestor) · [Manacher](#manacher) · [Math](#math) · [Matrix](#matrix) · [Memoization](#memoization) · [Merge Sort](#merge-sort) · [Minimax](#minimax) · [Number Theory](#number-theory) · [Prefix Sum](#prefix-sum) · [Quickselect](#quickselect) · [Quicksort](#quicksort) · [Recursion](#recursion) · [Simulation](#simulation) · [Sliding Window](#sliding-window) · [Sorting](#sorting) · [Stack](#stack) · [String](#string) · [String Matching](#string-matching) · [Topological Sort](#topological-sort) · [Tournament Sort](#tournament-sort) · [Tree](#tree) · [Trie](#trie) · [Two Pointers](#two-pointers) · [Union-Find](#union-find) · [Zero-Sum Game](#zero-sum-game)
+[Array](#array) · [Backtracking](#backtracking) · [Binary Lifting](#binary-lifting) · [Binary Search](#binary-search) · [Binary Search Tree](#binary-search-tree) · [Binary Tree](#binary-tree) · [Bit Manipulation](#bit-manipulation) · [Bracket Sequences](#bracket-sequences) · [Breadth-First Search](#breadth-first-search) · [Brute-Force Search](#brute-force-search) · [Bucket Sort](#bucket-sort) · [Combinatorics](#combinatorics) · [Complete Knapsack](#complete-knapsack) · [Counting](#counting) · [Data Stream](#data-stream) · [Depth-First Search](#depth-first-search) · [Design](#design) · [Directed Acyclic Graph](#directed-acyclic-graph) · [Divide and Conquer](#divide-and-conquer) · [DP on Trees](#dp-on-trees) · [Dynamic Programming](#dynamic-programming) · [Enumeration](#enumeration) · [Floyd's Cycle Finding Algorithm](#floyds-cycle-finding-algorithm) · [Game Theory](#game-theory) · [Graph](#graph) · [Greedy](#greedy) · [Hash Function](#hash-function) · [Hash Table](#hash-table) · [Heap (Priority Queue)](#heap-priority-queue) · [Interactive](#interactive) · [Knapsack Problem](#knapsack-problem) · [Linked List](#linked-list) · [Longest Common Subsequence](#longest-common-subsequence) · [Longest Increasing Subsequence](#longest-increasing-subsequence) · [Lowest Common Ancestor](#lowest-common-ancestor) · [Manacher](#manacher) · [Math](#math) · [Matrix](#matrix) · [Memoization](#memoization) · [Merge Sort](#merge-sort) · [Minimax](#minimax) · [Number Theory](#number-theory) · [Prefix Sum](#prefix-sum) · [Quickselect](#quickselect) · [Quicksort](#quicksort) · [Recursion](#recursion) · [Simulation](#simulation) · [Sliding Window](#sliding-window) · [Sorting](#sorting) · [Stack](#stack) · [String](#string) · [String Matching](#string-matching) · [Topological Sort](#topological-sort) · [Tournament Sort](#tournament-sort) · [Tree](#tree) · [Trie](#trie) · [Two Pointers](#two-pointers) · [Union-Find](#union-find) · [Zero-Sum Game](#zero-sum-game)
 
 ## Featured Problem Patterns
 
@@ -45,10 +45,10 @@ Each problem has its own folder at the repository root. For example, [0001-two-s
 
 | Metric | Count |
 | --- | ---: |
-| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 92 |
-| **Unique problems in this repository** | **92** |
-| Topics | 58 |
-| Easy | 32 |
+| [LeetCode profile · nxndinisah](https://leetcode.com/u/nxndinisah/) | 93 |
+| **Unique problems in this repository** | **93** |
+| Topics | 59 |
+| Easy | 33 |
 | Medium | 52 |
 | Hard | 8 |
 
@@ -126,6 +126,7 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0153-find-minimum-in-rotated-sorted-array](./0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii---input-array-is-sorted](./0167-two-sum-ii---input-array-is-sorted/) | Medium |
 | [0268-missing-number](./0268-missing-number/) | Easy |
+| [0278-first-bad-version](./0278-first-bad-version/) | Easy |
 | [0300-longest-increasing-subsequence](./0300-longest-increasing-subsequence/) | Medium |
 
 ## Binary Search Tree
@@ -383,6 +384,12 @@ Each problem counts once in the total and can appear under several topics. Topic
 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists/) | Hard |
 | [0295-find-median-from-data-stream](./0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](./0347-top-k-frequent-elements/) | Medium |
+
+## Interactive
+
+| Problem Name | Difficulty |
+| --- | --- |
+| [0278-first-bad-version](./0278-first-bad-version/) | Easy |
 
 ## Knapsack Problem
 

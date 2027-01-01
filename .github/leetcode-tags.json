@@ -126,6 +126,10 @@
     "Combinatorics",
     "Number Theory"
   ],
+  "first-bad-version": [
+    "Binary Search",
+    "Interactive"
+  ],
   "group-anagrams": [
     "Array",
     "Hash Table",
